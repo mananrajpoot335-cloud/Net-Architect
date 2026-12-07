@@ -1,13 +1,21 @@
-Net Architect (upgraded, v2.2)
+# Net Architect – AI-Powered Network Topology Designer
 
-Run:
-  Standalone: open NetTopo_Studio_Standalone.html (no server needed).
-  With AI Architect: node server.js -> http://localhost:8787 (server.js and diagnose.js are unchanged).
+**Design. Visualize. Build Professional Networks.**
 
-v2.2: image import fixed for real-world diagrams (zones, gradient backgrounds, old exports); fully offline, never calls any AI API.
-v2.1: import no longer freezes on large diagrams (progress shown, ~10x faster); redesigned device icons;
-new default "Professional dark" background (+ "Light paper"); faster drawing of large topologies
-(off-screen culling, simplified view when zoomed out); tidier tree layout for AI-generated topologies and Auto layout.
+Net Architect is a professional network topology design software that helps network engineers, IT professionals and system administrators create, edit and visualize network diagrams.
 
-Privacy: with "Embed editable data" ticked (default) exported PNG/SVG/PDF carry the whole project
-(notes, IPs, all properties). Untick it before sending files to clients.
+### Key Features
+- AI-assisted network topology generation
+- Standalone mode – no server required for basic operation
+- Offline functionality – no AI API required for offline features
+- Professional device icons and network layouts
+- Auto Layout and topology editing
+- Import existing diagrams and project exports
+- Export diagrams to PNG, SVG and PDF
+- Supports Enterprise, CCTV, Campus, Data Center and Small Office network designs
+
+**Version:** 2.2
+
+**Live Demo:** https://mananrajpoot335-cloud.github.io/Net-Architect/
+
+**Privacy Note:** Exported files may contain embedded editable project data, including notes, IP addresses and device properties. Disable "Embed editable data" before sharing confidential diagrams.
