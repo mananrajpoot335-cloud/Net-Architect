@@ -1,4 +1,4 @@
-NetTopo Studio (upgraded, v2.2)
+Net Architect (upgraded, v2.2)
 
 Run:
   Standalone: open NetTopo_Studio_Standalone.html (no server needed).
